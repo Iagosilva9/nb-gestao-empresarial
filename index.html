@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="canonical" href="https://nbgestaodp.com.br/">
+<meta property="og:url" content="https://nbgestaodp.com.br/">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/png" href="img/logo.png">
+<meta property="og:title" content="NB Gestão Empresarial | DP, Financeiro e Tributos">
+<meta property="og:description" content="Mais organização, estratégia e segurança para a gestão do seu negócio.">
+<meta property="og:image" content="https://nbgestaodp.com.br/img/logo.png">
+<title>NB Gestão Empresarial | DP, Financeiro e Tributos</title>
+<meta name="description" content="NB Gestão Empresarial: Departamento Pessoal, Gestão Financeira e Reforma Tributária. Mais organização, estratégia e segurança para a gestão do seu negócio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--g:#0a1f14;--g2:#10301f;--g3:#173d29;--gold:#c9a24e;--gold2:#e0bd6e;--cream:#f5eedc;--mute:#b9c4b6;--ln:rgba(201,162,78,.35);
+--serif:"Cormorant Garamond",Georgia,serif;--sans:Poppins,system-ui,-apple-system,"Segoe UI",sans-serif;
+box-sizing:border-box;color-scheme:dark;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--g);color:var(--cream);font:400 16px/1.7 var(--sans)}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.1;margin:0 0 .5em;letter-spacing:.2px}
+h1{font-size:clamp(2.4rem,7vw,4.3rem)}h2{font-size:clamp(1.9rem,4.5vw,2.8rem)}h3{font-size:1.5rem}
+p{margin:0 0 1em;color:var(--mute)}
+.w{max-width:1080px;margin:0 auto;padding:0 20px}
+section.s{padding:64px 0;border-top:1px solid var(--ln)}
+:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--g);z-index:60}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:rgba(10,31,20,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--ln)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-family:var(--serif);font-size:1.25rem;font-weight:700}
+.brand img{width:44px;height:44px}
+nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0}
+nav a{display:block;padding:8px 12px;text-decoration:none;font-size:.88rem;border-radius:6px;color:var(--mute)}
+nav a:hover,nav a.on{color:var(--gold2)}
+#mb{display:none;background:none;border:1px solid var(--ln);color:var(--gold2);border-radius:8px;padding:8px 12px;font:inherit;cursor:pointer}
+.btn{display:inline-block;background:var(--gold);color:var(--g);border:0;border-radius:8px;padding:13px 24px;font:600 .95rem var(--sans);text-decoration:none;cursor:pointer;transition:background .2s}
+.btn:hover{background:var(--gold2)}
+.btn.o{background:none;color:var(--gold2);border:1px solid var(--gold)}
+.btn.o:hover{background:rgba(201,162,78,.12)}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.hero{padding:56px 0 72px;display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center}
+.hero img{width:100%;max-width:300px;justify-self:center;filter:drop-shadow(0 12px 40px rgba(0,0,0,.5));animation:rise .9s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.gold{color:var(--gold)}
+.lead{font-size:1.1rem;max-width:56ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin-top:28px}
+.card{background:var(--g2);border:1px solid var(--ln);border-radius:12px;padding:26px}
+.card.top{border-top:3px solid var(--gold)}
+.card p:last-child{margin-bottom:0}
+.ic{width:42px;height:42px;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold2);font-family:var(--serif);font-size:1.3rem;margin-bottom:14px}
+ul.ck{list-style:none;padding:0;margin:0}
+ul.ck li{padding:8px 0 8px 28px;position:relative;color:var(--cream);border-bottom:1px solid rgba(201,162,78,.15)}
+ul.ck li::before{content:"✓";position:absolute;left:0;color:var(--gold)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:24px}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin-top:24px}
+.steps div{counter-increment:s;border-left:2px solid var(--gold);padding-left:16px}
+.steps div::before{content:counter(s);font-family:var(--serif);font-size:2rem;color:var(--gold)}
+.price{font-family:var(--serif);font-size:2rem;color:var(--gold2);margin:10px 0 2px}
+.price small{font:400 .85rem var(--sans);color:var(--mute)}
+.tag{display:inline-block;font-size:.75rem;color:var(--g);background:var(--gold);border-radius:20px;padding:2px 12px;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.chip{background:none;border:1px solid var(--ln);color:var(--mute);border-radius:20px;padding:6px 16px;font:inherit;font-size:.85rem;cursor:pointer}
+.chip.on{background:var(--gold);color:var(--g);border-color:var(--gold)}
+form{display:grid;gap:14px;max-width:640px}
+label{font-size:.85rem;color:var(--mute);display:grid;gap:5px}
+input,select,textarea{background:var(--g2);border:1px solid var(--ln);border-radius:8px;color:var(--cream);padding:12px;font:inherit;width:100%}
+textarea{min-height:110px;resize:vertical}
+.note{background:var(--g3);border:1px solid var(--gold);border-radius:10px;padding:14px 16px;margin-top:16px;font-size:.9rem;color:var(--cream)}
+.note[hidden]{display:none}
+footer{border-top:1px solid var(--ln);padding:40px 0 48px;background:#07170e}
+footer .w{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:28px}
+footer p,footer a{font-size:.9rem;color:var(--mute)}
+.fw{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:55;box-shadow:0 6px 24px rgba(0,0,0,.5)}
+.disc{font-size:.82rem;color:var(--mute);border-top:1px solid var(--ln);padding-top:14px;margin-top:28px}
+@media(max-width:760px){
+#mb{display:block}
+nav{position:absolute;left:0;right:0;top:68px;background:var(--g);border-bottom:1px solid var(--ln);display:none}
+nav.open{display:block}nav ul{flex-direction:column;padding:8px 20px 16px}
+.hero,.two,footer .w{grid-template-columns:1fr}.hero img{max-width:200px;order:-1}
+section.s{padding:44px 0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="w nav">
+<a class="brand" href="#inicio"><img src="img/logo.png" alt="Logomarca NB Gestão Empresarial"><span>NB Gestão Empresarial</span></a>
+<button id="mb" aria-label="Abrir menu" aria-expanded="false">Menu</button>
+<nav id="nav" aria-label="Principal"><ul>
+<li><a href="#inicio">Início</a></li><li><a href="#pessoal">Dep. Pessoal</a></li><li><a href="#financeira">Financeira</a></li><li><a href="#reforma">Reforma Tributária</a></li><li><a href="#planos">Planos</a></li><li><a href="#informativos">Informativos</a></li><li><a href="#contato">Contato</a></li>
+</ul></nav></div></header>
+<main id="app"></main>
+<a class="btn fw" href="#contato" id="fw">WhatsApp</a>
+<footer><div class="w">
+<div><p class="brand" style="font-size:1.3rem;color:var(--cream)">NB Gestão Empresarial</p><p>DP | Financeiro | Tributos<br>Sua empresa em dia, sem dor de cabeça.</p></div>
+<div><p><a href="#pessoal">Departamento Pessoal</a><br><a href="#financeira">Gestão Financeira</a><br><a href="#reforma">Reforma Tributária</a><br><a href="#planos">Planos e Investimentos</a></p></div>
+<div><p id="fcontact"></p></div>
+</div></footer>
+<script>
+/* ===== CONFIGURAÇÃO: edite aqui ===== */
+const CFG={
+ whatsapp:"",            // só números, com DDI+DDD. Ex.: "5511900000000". Vazio = botões avisam que falta configurar
+ instagram:"nb.gestaoempresarial",
+ tagline:"Mais organização, estratégia e segurança para a gestão do seu negócio."
+};
+const DEPTS={
+pessoal:{t:"Departamento Pessoal",intro:"A rotina trabalhista da sua empresa organizada, com prazos controlados e documentos em dia, atuando junto à sua contabilidade.",
+ serv:["Admissão de colaboradores","Demissão e rescisão contratual","Processamento de folha de pagamento, em conjunto com a contabilidade","Controle de férias","Gestão de benefícios","Controle de ponto e jornada","Organização de documentos trabalhistas","Acompanhamento de obrigações trabalhistas","Orientações sobre legislação trabalhista","Organização e estruturação do Departamento Pessoal"],
+ ben:["Folha fechada no prazo, sem correria","Termos e holerites assinados e organizados","Menos risco de multa e passivo trabalhista","Quadro de funcionários sob controle"],
+ prob:["Ponto enviado fora do prazo","Rescisões pagas com atraso","Excesso de atestados e admissões sem controle","Documentos trabalhistas desorganizados"],
+ perfil:"Empresas com equipe própria que perdem prazos no DP, ou que querem estruturar o setor sem montar um time interno."},
+financeira:{t:"Gestão Financeira",intro:"Organização financeira que evita atrasos, multas e juros, e dá clareza para decidir.",
+ serv:["Gestão de contas a pagar","Gestão de contas a receber","Controle de fluxo de caixa","Organização financeira empresarial","Controle de despesas","Planejamento financeiro","Relatórios gerenciais","Acompanhamento de resultados","Organização de processos financeiros","Apoio à tomada de decisões"],
+ ben:["Vencimentos e recebimentos acompanhados","Menos multas e juros por esquecimento","Visão clara do caixa e das despesas","Relatórios para decidir com segurança"],
+ prob:["Contas pagas em atraso","Recebimentos sem acompanhamento","Despesas sem controle","Falta de relatórios para decidir"],
+ perfil:"Empresas que misturam rotina e financeiro, têm contas espalhadas ou precisam de relatórios gerenciais simples e confiáveis."}};
+const PLANOS=[
+ {n:"Departamento Pessoal",d:"Folha, rescisões, férias, termos e assinaturas de holerites.",p:"R$ 3.000,00"},
+ {n:"Gestão Financeira: Contas a Pagar",d:"Planilha e controle de prazos das contas a pagar.",p:"R$ 2.500,00"},
+ {n:"Gestão Financeira: Contas a Receber",d:"Planilha e controle de prazos das contas a receber.",p:"R$ 2.500,00"},
+ {n:"DP + Contas a Pagar ou a Receber",d:"DP completo com a gestão financeira de uma das frentes.",p:"R$ 4.050,00",tag:"Economia de R$ 1.450,00"},
+ {n:"Pacote Completo",d:"Departamento Pessoal + Contas a Pagar + Contas a Receber.",p:"R$ 6.450,00",tag:"Melhor custo-benefício"},
+ {n:"Serviço personalizado",d:"Reforma Tributária, estruturação do DP ou outra necessidade da sua empresa.",p:""}];
+const POSTS=[
+ {c:"Trabalhista",t:"Fechar o ponto no prazo evita retrabalho na folha",x:"Quando o ponto chega atrasado, a folha atrasa e a conferência fica apressada. Definir uma data fixa de envio e um responsável reduz erros e recálculos."},
+ {c:"Financeiro",t:"Contas a pagar com calendário: menos juros, menos susto",x:"Uma planilha simples com vencimentos, valores e status já mostra o que vence na semana e evita pagamentos em atraso."},
+ {c:"Reforma Tributária",t:"Por onde começar a se preparar",x:"Comece conhecendo como sua empresa vende, compra e é tributada hoje. Com esse retrato, fica mais fácil conversar com a contabilidade sobre o que muda."},
+ {c:"Gestão",t:"Processo escrito vale mais que memória",x:"Registrar o passo a passo de admissões, rescisões e pagamentos facilita a rotina e reduz a dependência de uma única pessoa."}];
+const CATS=["Todos","Trabalhista","Financeiro","Reforma Tributária","Gestão","Notícias","Legislação"];
+/* ===== fim da configuração ===== */
+const $=s=>document.querySelector(s),app=$("#app");
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const li=a=>`<ul class="ck">${a.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`;
+function wa(msg,box){
+ if(!CFG.whatsapp){const n=box||$("#toast");n.hidden=false;n.innerHTML="O número de WhatsApp da empresa ainda não foi configurado. Sua mensagem está pronta:<br><br><em>"+esc(msg)+"</em>";return}
+ window.open("https://wa.me/"+CFG.whatsapp+"?text="+encodeURIComponent(msg),"_blank","noopener");
+}
+const toast='<div class="note" id="toast" role="status" hidden></div>';
+const cta=(t="Solicitar orçamento")=>`<div class="row"><a class="btn" href="#contato">${t}</a><button class="btn o" data-wa="Olá! Gostaria de conversar com a NB Gestão Empresarial.">Falar pelo WhatsApp</button></div>${toast}`;
+const R={
+inicio:()=>`<div class="w hero"><div><h1>${esc(CFG.tagline)}</h1><p class="lead">Departamento Pessoal, Gestão Financeira e orientação sobre a Reforma Tributária, lado a lado com a contabilidade da sua empresa. Sua empresa em dia, <span class="gold">sem dor de cabeça</span>.</p>${cta()}</div><img src="img/logo.png" alt="NB Gestão Empresarial: DP, Financeiro e Tributos"></div>
+<section class="s"><div class="w"><h2>Três frentes para organizar sua empresa</h2><div class="grid">
+<a class="card top" href="#pessoal" style="text-decoration:none"><div class="ic">DP</div><h3>Departamento Pessoal</h3><p>Folha, rescisões, férias, ponto e documentos trabalhistas em dia.</p></a>
+<a class="card top" href="#financeira" style="text-decoration:none"><div class="ic">$</div><h3>Gestão Financeira</h3><p>Contas a pagar e a receber, fluxo de caixa e relatórios gerenciais.</p></a>
+<a class="card top" href="#reforma" style="text-decoration:none"><div class="ic">T</div><h3>Reforma Tributária</h3><p>Informação clara para sua empresa entender e se organizar.</p></a></div></div></section>
+<section class="s"><div class="w"><h2>Diferenciais da NB</h2><div class="grid">
+<div class="card"><h3>Lado a lado com a contabilidade</h3><p>Atuamos em conjunto com o seu escritório contábil, sem substituí-lo.</p></div>
+<div class="card"><h3>Prazos sob controle</h3><p>Planilhas e rotinas que evitam atrasos, multas e juros.</p></div>
+<div class="card"><h3>Contratação sob medida</h3><p>Escolha só o que sua empresa precisa, com condição especial nos pacotes.</p></div>
+<div class="card"><h3>Cuidado com os dados</h3><p>Tratamento das informações dos colaboradores em linha com a LGPD.</p></div></div></div></section>
+<section class="s"><div class="w"><h2>Como podemos ajudar sua empresa?</h2><div class="steps">
+<div><h3>Conversa inicial</h3><p>Entendemos a rotina e as necessidades da sua empresa.</p></div>
+<div><h3>Contrato</h3><p>Prestação de serviços formalizada em contrato, com escopo claro.</p></div>
+<div><h3>Implantação</h3><p>Criação das planilhas e dos controles de apoio.</p></div>
+<div><h3>Rotina mensal</h3><p>Acompanhamento junto à contabilidade, com prazos em dia.</p></div></div>
+<p style="margin-top:28px" class="lead">Vamos organizar a gestão da sua empresa?</p>${cta("Solicitar orçamento")}</div></section>`,
+dept:k=>{const d=DEPTS[k];return `<div class="w" style="padding-top:56px;padding-bottom:56px"><h1>${d.t}</h1><p class="lead">${d.intro}</p>${cta()}</div>
+<section class="s"><div class="w"><h2>O que fazemos</h2>${li(d.serv)}</div></section>
+<section class="s"><div class="w two"><div class="card top"><h3>Benefícios</h3>${li(d.ben)}</div><div class="card top"><h3>Problemas que resolvemos</h3>${li(d.prob)}</div></div>
+<div class="w"><div class="card" style="margin-top:24px"><h3>Quem pode contratar</h3><p>${d.perfil}</p></div></div></section>
+<section class="s"><div class="w"><h2>Veja os planos</h2><p>Serviços individuais ou em pacote, com condição especial nas combinações.</p><div class="row"><a class="btn" href="#planos">Planos e Investimentos</a></div></div></section>`},
+reforma:()=>`<div class="w" style="padding-top:56px;padding-bottom:56px"><h1>Reforma Tributária</h1><p class="lead">Informação em linguagem simples para sua empresa entender o que está mudando e começar a se organizar.</p></div>
+<section class="s"><div class="w two"><div class="card top"><h3>O que é a Reforma Tributária?</h3><p>É a mudança no sistema de impostos sobre o consumo no Brasil, aprovada pela Emenda Constitucional 132/2023 e regulamentada por lei complementar. A ideia é simplificar a tributação sobre bens e serviços.</p></div>
+<div class="card top"><h3>Principais mudanças</h3>${li(["CBS (federal) e IBS (estados e municípios) no lugar de tributos atuais sobre o consumo, como PIS, Cofins, ICMS e ISS","Imposto Seletivo sobre produtos e serviços prejudiciais à saúde e ao meio ambiente","Transição gradual, com início em 2026 e conclusão prevista para 2033"])}</div></div>
+<div class="w two"><div class="card"><h3>Como impacta as empresas</h3><p>Mudam a forma de calcular e apurar impostos, a emissão de notas fiscais, o tratamento de créditos e, em muitos casos, a precificação. O efeito varia conforme o regime tributário e a atividade.</p></div>
+<div class="card"><h3>Setores que podem ser afetados</h3><p>Comércio, indústria, serviços, construção, agronegócio e saúde, entre outros, com regras e prazos que podem variar por setor.</p></div></div></section>
+<section class="s"><div class="w two"><div class="card top"><h3>O que organizar desde já</h3>${li(["Cadastros de clientes, fornecedores e produtos","Emissão de notas e sistemas de gestão atualizados","Fluxo de caixa e formação de preços","Conversa com a contabilidade sobre o regime da empresa"])}</div>
+<div class="card top"><h3>Como a NB pode ajudar</h3><p>Orientamos a organização interna da rotina financeira e de DP, atuando junto à sua contabilidade, que segue responsável pelos tributos e pela apuração fiscal.</p>${cta("Conversar com a NB")}</div></div>
+<div class="w"><p class="disc">Conteúdo informativo, em linguagem simplificada, sem caráter de consultoria tributária. Prazos e regras podem mudar; confirme sempre a legislação vigente com a sua contabilidade. Novos conteúdos em <a href="#informativos" style="color:var(--gold2)">Informativos e Orientações</a>.</p></div></section>`,
+planos:()=>`<div class="w" style="padding-top:56px;padding-bottom:56px"><h1>Planos e Investimentos</h1><p class="lead">Serviços individuais, pacotes e planos mensais. Valores mensais em reais; os pacotes têm condição especial em relação à contratação separada.</p></div>
+<section class="s"><div class="w"><div class="grid">${PLANOS.map((p,i)=>`<div class="card top">${p.tag?`<span class="tag">${esc(p.tag)}</span>`:""}<h3>${esc(p.n)}</h3><p>${esc(p.d)}</p>${p.p?`<div class="price">${esc(p.p)} <small>/mês</small></div>`:`<div class="price" style="font-size:1.4rem">Solicitar orçamento</div>`}<p></p><button class="btn${p.tag?"":" o"}" data-plan="${i}">Solicitar proposta</button></div>`).join("")}</div>${toast}
+<p class="disc">Prestação de serviços como pessoa jurídica, formalizada em contrato. Atuação em conjunto com a contabilidade, sem substituí-la. Sistemas de ponto eletrônico e de avaliação de clientes só são implantados quando necessários.</p></div></section>`,
+informativos:()=>`<div class="w" style="padding-top:56px;padding-bottom:56px"><h1>Informativos e Orientações</h1><p class="lead">Notícias, orientações e atualizações para a gestão do seu negócio.</p>
+<div class="chips" id="chips">${CATS.map((c,i)=>`<button class="chip${i?"":" on"}" data-cat="${c}">${c}</button>`).join("")}</div><div class="grid" id="posts"></div></div>`,
+contato:()=>`<div class="w" style="padding-top:56px;padding-bottom:56px"><h1>Solicite seu orçamento</h1><p class="lead">Conte sobre sua empresa. Ao enviar, a conversa abre no WhatsApp com os dados preenchidos.</p>
+<form id="f"><label>Nome<input name="nome" required autocomplete="name"></label><label>Nome da empresa<input name="empresa" required autocomplete="organization"></label>
+<label>Telefone/WhatsApp<input name="tel" type="tel" required autocomplete="tel"></label><label>E-mail<input name="email" type="email" required autocomplete="email"></label>
+<label>Serviço de interesse<select name="serv">${PLANOS.map(p=>`<option>${esc(p.n)}</option>`).join("")}<option>Reforma Tributária (orientação)</option></select></label>
+<label>Quantidade de colaboradores (quando aplicável)<input name="qtd" type="number" min="0"></label><label>Mensagem<textarea name="msg"></textarea></label>
+<div><button class="btn" type="submit">Enviar pelo WhatsApp</button></div><div class="note" id="fn" role="status" hidden></div></form></div>`};
+function posts(c="Todos"){const l=POSTS.filter(p=>c==="Todos"||p.c===c);$("#posts").innerHTML=l.length?l.map(p=>`<article class="card top"><span class="tag">${esc(p.c)}</span><h3>${esc(p.t)}</h3><p>${esc(p.x)}</p></article>`).join(""):'<p>Ainda não há publicações nesta categoria.</p>'}
+function go(){
+ const h=(location.hash||"#inicio").slice(1),k=R[h]?h:(DEPTS[h]?"dept":"inicio");
+ app.innerHTML=k==="dept"?R.dept(h):R[k]();
+ document.querySelectorAll("nav a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+h));
+ $("#nav").classList.remove("open");$("#mb").setAttribute("aria-expanded","false");
+ if(h==="informativos")posts();
+ window.scrollTo(0,0);
+ document.title=(DEPTS[h]?DEPTS[h].t+" | ":"")+"NB Gestão Empresarial";
+}
+document.addEventListener("click",e=>{
+ const t=e.target.closest("[data-wa],[data-plan],[data-cat],#mb,#fw");if(!t)return;
+ if(t.dataset.wa)wa(t.dataset.wa,t.closest("section,div.w")?.querySelector("#toast"));
+ else if(t.dataset.plan!==undefined)wa("Olá! Tenho interesse no serviço: "+PLANOS[t.dataset.plan].n+". Gostaria de receber uma proposta.");
+ else if(t.dataset.cat){document.querySelectorAll(".chip").forEach(c=>c.classList.toggle("on",c===t));posts(t.dataset.cat)}
+ else if(t.id==="mb"){const o=$("#nav").classList.toggle("open");t.setAttribute("aria-expanded",o)}
+ else if(t.id==="fw"){e.preventDefault();wa("Olá! Gostaria de conversar com a NB Gestão Empresarial.",$("#toast")||null)}
+});
+document.addEventListener("submit",e=>{
+ if(e.target.id!=="f")return;e.preventDefault();const d=Object.fromEntries(new FormData(e.target));
+ wa(`Olá! Sou ${d.nome}, da empresa ${d.empresa}.\nServiço de interesse: ${d.serv}.\n`+(d.qtd?`Colaboradores: ${d.qtd}.\n`:"")+`Telefone: ${d.tel}\nE-mail: ${d.email}\n`+(d.msg?`Mensagem: ${d.msg}`:""),$("#fn"));
+});
+$("#fcontact").innerHTML=`<a href="https://instagram.com/${CFG.instagram}" target="_blank" rel="noopener">Instagram @${CFG.instagram}</a><br>${CFG.whatsapp?"":"WhatsApp: em breve"}`;
+if(CFG.whatsapp)$("#fw").remove();
+addEventListener("hashchange",go);go();
+</script>
+</body>
+</html>
